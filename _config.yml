@@ -3,5 +3,6 @@ exclude:
   - tools
   - social
   - CLAUDE.md
+  - AGENTS.md
   - README.md
   - _config.yml
